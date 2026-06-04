@@ -1,35 +1,7 @@
 # data-manipulation
 
-Se debe realizar un análisis preliminar de las tarifas prepago Surf y Ultimate para identificar cuál genera mayores ingresos. Para ello, se trabajó con datos de 500 clientes durante 2018, incluyendo información sobre su ubicación, plan contratado, llamadas realizadas y mensajes enviados. 
+El objetivo del proyecto fue analizar los hábitos de compra de los clientes de Instacart a partir de un conjunto de datos con valores ausentes y duplicados. Se buscaba identificar patrones de consumo, frecuencia de pedidos y productos más demandados para generar insights útiles sobre el comportamiento de los usuarios.
 
-El objetivo es analizar el comportamiento de los usuarios y, mediante pruebas estadísticas, determinar qué tarifa aporta más ingresos en promedio para apoyar decisiones del presupuesto publicitario.
+Proceso
 
-Paso 1. Preparación de datos
-Se deben limpiar y transformar los datos al formato adecuado, identificando y corrigiendo errores. Luego, calcular por usuario y por mes:
-
-Número de llamadas y minutos consumidos.
-Cantidad de SMS enviados.
-Volumen de datos utilizados.
-Ingresos mensuales, considerando excedentes sobre el plan y la cuota mensual correspondiente.
-
-Paso 2. Análisis de datos
-Analizar el comportamiento de los usuarios de cada tarifa:
-
-Consumo mensual de minutos, SMS y datos.
-Cálculo de media, varianza y desviación estándar.
-Creación de histogramas y análisis de las distribuciones.
-
-Paso 3. Prueba de hipótesis
-Evaluar estadísticamente si:
-
-Los ingresos promedio entre las tarifas Surf y Ultimate son diferentes.
-Los ingresos promedio de usuarios de Nueva York–Nueva Jersey difieren de otras regiones.
-
-Además, definir:
-
-Hipótesis nula y alternativa.
-Nivel de significancia (alfa).
-Criterio estadístico utilizado.
-
-Paso 4. Conclusión general
-Presentar las conclusiones finales del análisis en un Jupyter Notebook, organizando código en celdas de código y explicaciones en Markdown con formato claro y estructurado.
+Se realizó un proceso de limpieza y transformación de datos utilizando Python y librerías como Pandas, NumPy y Matplotlib. Se corrigieron tipos de datos, se identificaron y trataron valores ausentes y duplicados, y posteriormente se desarrolló un análisis exploratorio mediante gráficos y métricas estadísticas. El trabajo se documentó en Jupyter Notebook con visualizaciones claras y explicaciones de los hallazgos obtenidos.
